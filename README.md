@@ -1,1 +1,0 @@
-# KENAR-MAHALLE-
